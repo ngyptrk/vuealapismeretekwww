@@ -1,0 +1,1 @@
+import{_ as o,c as t,a as s,o as n}from"./index-CxaeBrwJ.js";const r={};function a(c,e,l,p,u,_){return n(),t("div",null,[...e[0]||(e[0]=[s("h1",null,"About",-1)])])}const f=o(r,[["render",a]]);export{f as default};
